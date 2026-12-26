@@ -1,0 +1,25 @@
+# Robots.txt for Mini Boss Mobile Mechanic
+# Allows search engines and AI search crawlers.
+# Replace [PLACEHOLDER_DOMAIN] in src/config/business.ts and re-run build before launch.
+
+User-agent: *
+Allow: /
+Disallow: /thank-you
+Disallow: /404
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://[PLACEHOLDER_DOMAIN]/sitemap.xml

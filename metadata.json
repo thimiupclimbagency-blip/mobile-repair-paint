@@ -1,0 +1,6 @@
+{
+  "name": "Mini Boss Mobile Mechanic",
+  "description": "24/7 mobile car repair in Atlanta, GA. Call +1 (678) 608-0681 or text for a free quote at your home, job, or roadside.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
